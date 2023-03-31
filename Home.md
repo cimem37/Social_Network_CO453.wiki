@@ -1,16 +1,8 @@
 # App04: Social Network - Inheritance
 ## Description
-This application is the first version of a system that will allow users to post messages and photos that other users can view and like. (Any similarities to Facebook is purely coincidental!).  This App is based on the BlueJ book chapter 8 in version 5, there is no video of that chapter.  In BlueJ version 6 it is discussed in chapters 10 and 11.  
-
-[There is a video to guide you through the code refactoring.](https://youtu.be/5zQTaEsYHoE)     
-Please read the BlueJ book for a deeper understanding of the concepts covered.
+I have created his application that is of social media early stage ( social network ) which enables users to post messages and pictures , the users of this application can preview all of the publications and search for specifically certain user's posts by user name search .
 
 
-[2022 Example of Partial Refactor](https://github.com/BNU-CO453/ConsoleAppAnswer)    
-[Friday 24/03 2023 Example Refactor](https://github.com/BNU-CO453/FridayApps/tree/13Clock)    
-
-
-You must add any images to an **images** folder (the hmtl naming convention folder names start with lower case letters) inside of the wwwroot folder.  There is no need to add code for users to upload image files.  Although that is an extension that would be needed for a full featured application.
 
 ## Design
 ### UML: Use Case Diagram 
