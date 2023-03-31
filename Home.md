@@ -51,9 +51,13 @@ I have created his application that is of social media early stage ( social netw
 
 - option 3 preview all submissions - 
 
+
+
 <img width="384" alt="image" src="https://user-images.githubusercontent.com/76502749/229103325-d2607aa5-96ac-495b-8bbd-649906cdd25a.png">
 
 - option 4 preview specific user's submission , user name input -
+
+
 <img width="379" alt="image" src="https://user-images.githubusercontent.com/76502749/229103822-6e35a5a0-d9f6-4f82-9ae2-4244f00d5ce9.png">
 
 
