@@ -75,11 +75,13 @@ I have created his application that is of social media early stage ( social netw
 <img width="379" alt="image" src="https://user-images.githubusercontent.com/76502749/229103822-6e35a5a0-d9f6-4f82-9ae2-4244f00d5ce9.png">
 
 
-- piramatiko -
+- option 5 ( exit - termination) -
+
+<img width="488" alt="image" src="https://user-images.githubusercontent.com/76502749/229106046-6f96b5d7-c515-4f05-aba5-47ef3170d5c4.png">
 
 
  
-<img width="358" alt="image" src="https://user-images.githubusercontent.com/76502749/229102382-d25600fb-1d37-4f71-b54f-16d4c77ae019.png">
+
 
 ### Black Box Testing
 *NONE*
