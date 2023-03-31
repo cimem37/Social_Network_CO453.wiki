@@ -49,11 +49,16 @@ I have created his application that is of social media early stage ( social netw
 
 - image succesfully submitted ( URL submitted ) - 
 
+
+
+<img width="384" alt="image" src="https://user-images.githubusercontent.com/76502749/229103325-d2607aa5-96ac-495b-8bbd-649906cdd25a.png">
+
+
+
 - option 3 preview all submissions - 
 
 
 
-<img width="384" alt="image" src="https://user-images.githubusercontent.com/76502749/229103325-d2607aa5-96ac-495b-8bbd-649906cdd25a.png">
 
 - option 4 preview specific user's submission , user name input -
 
