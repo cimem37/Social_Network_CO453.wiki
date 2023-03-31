@@ -4,11 +4,7 @@ This application is the first version of a system that will allow users to post 
 
 [There is a video to guide you through the code refactoring.](https://youtu.be/5zQTaEsYHoE)     
 Please read the BlueJ book for a deeper understanding of the concepts covered.
-## Web Only Version
-If you wish to create a Web version of this app using ASP.NET Core then YOU MUST WATCH      
-[Video: Implement App04 with Inheritance and ASP.NET MVC with EF Core](https://youtu.be/FfzFPZVCY8E) and  a second video in Week 8 Pre-Lesson Videos.
 
-You can if you wish create a web only version (NO CONSOLE APP) which would also count as your extension of the requirements worth around 15% of the marks.  The **Post**, **PhotoPost** and  **MessagePost** classes would form the **Model**, the **Controllers** and **Views** would form the NetworkApp and the **NewsPost** classes. 
 
 [2022 Example of Partial Refactor](https://github.com/BNU-CO453/ConsoleAppAnswer)    
 [Friday 24/03 2023 Example Refactor](https://github.com/BNU-CO453/FridayApps/tree/13Clock)    
