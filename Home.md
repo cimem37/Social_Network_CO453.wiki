@@ -60,7 +60,7 @@ I have created his application that is of social media early stage ( social netw
 
 
 
-<img width="358" alt="image" src="https://user-images.githubusercontent.com/76502749/229102382-d25600fb-1d37-4f71-b54f-16d4c77ae019.png">
+<img width="424" alt="image" src="https://user-images.githubusercontent.com/76502749/229105492-a438cd9d-ffb4-4514-8960-9ee5a7c74e31.png">
 
 
 
