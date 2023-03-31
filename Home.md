@@ -60,6 +60,15 @@ I have created his application that is of social media early stage ( social netw
 
 
 
+<img width="358" alt="image" src="https://user-images.githubusercontent.com/76502749/229102382-d25600fb-1d37-4f71-b54f-16d4c77ae019.png">
+
+
+
+
+
+
+
+
 - option 4 preview specific user's submission , user name input -
 
 
