@@ -9,9 +9,7 @@ I have created his application that is of social media early stage ( social netw
 ![image](https://user-images.githubusercontent.com/76502749/229097329-db8616cb-c417-4d2d-9c3f-f081b8e866fd.png)
 
 
-### UML: Class Diagram
-*to be replaced by the student*      
-![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
+
 
 ## Testing
 
