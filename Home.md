@@ -28,6 +28,8 @@ I have created his application that is of social media early stage ( social netw
 
 <img width="432" alt="image" src="https://user-images.githubusercontent.com/76502749/229099207-36acb80a-3746-49da-8435-fc2385722bcd.png">
 - Username submitted - 
+
+<img width="458" alt="image" src="https://user-images.githubusercontent.com/76502749/229100329-1e6462c4-5d3f-48e7-a90d-affccfeec576.png">
  
 
 ### Black Box Testing
