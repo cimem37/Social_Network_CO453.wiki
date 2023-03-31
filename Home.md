@@ -14,7 +14,17 @@ I have created his application that is of social media early stage ( social netw
 ![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
 
 ## Testing
-*Just add a screen shot of the 9 features listed*
+
+- option 1 - selected must fulfil username 
+<img width="525" alt="image" src="https://user-images.githubusercontent.com/76502749/229098041-97b17697-52cc-44fe-a22c-f1a0929b1388.png"> 
+- Username submitted -
+<img width="494" alt="image" src="https://user-images.githubusercontent.com/76502749/229098520-87599fe9-8bf6-4602-8ac4-01cc027d0d55.png">
+- message submitted -
+<img width="465" alt="image" src="https://user-images.githubusercontent.com/76502749/229098850-c6f04a8a-7957-4189-bc27-ba719b9a4abf.png">
+- option 2 selected submit an image -
+<img width="432" alt="image" src="https://user-images.githubusercontent.com/76502749/229099207-36acb80a-3746-49da-8435-fc2385722bcd.png">
+- Username submitted - 
+ 
 
 ### Black Box Testing
 *NONE*
