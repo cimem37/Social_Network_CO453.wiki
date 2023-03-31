@@ -18,6 +18,8 @@ I have created his application that is of social media early stage ( social netw
 - option 1 - selected must fulfil username 
 
 
+
+
 <img width="525" alt="image" src="https://user-images.githubusercontent.com/76502749/229098041-97b17697-52cc-44fe-a22c-f1a0929b1388.png"> 
 - Username submitted -
 
