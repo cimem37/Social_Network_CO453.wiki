@@ -98,9 +98,9 @@ I have created his application that is of social media early stage ( social netw
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Extension : I could have added an comment for  posts function 
+2. Extension : I could have added an like & dislike for posts function  
+3. Improvement : I could create an web version of the social network for wider accessibility . 
+4. Limitation : I did not create a personal messaging system and have all messages to be able for viewing from everyone .
+5. Improvement : I could allow more types of files to be uploaded by users ( e.g gif's , .mp4's , .wma's ) in order to the network to be more useful or at least something close to the 4chan experience .
 
