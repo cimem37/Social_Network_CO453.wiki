@@ -84,7 +84,17 @@ I have created his application that is of social media early stage ( social netw
 
 
 ### Black Box Testing
-*NONE*
+
+- estimation : must accept only valid choices and reject ( give warning ) for anything else -
+
+
+<img width="480" alt="image" src="https://user-images.githubusercontent.com/76502749/229106314-a9c50701-389c-4da7-902a-f1c8301d912f.png">
+
+
+
+- Success ]
+
+
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
